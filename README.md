@@ -145,7 +145,7 @@ Developed a Python-based automation program to consolidate monthly cash flow dat
 
 <br/>
 
-<a href="https://github.com/Jeeunun/automated_consolidation-of-cash-flow-data_SHUC">
+<a href="https://github.com/Jeeunun/automated_consolidation-of-cash-flow-data_SHUC](https://github.com/Jeeunun/Automated-consolidation-of-cash-flow-data_SHUC.git">
   <img src="https://img.shields.io/badge/VIEW_PROJECT-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
