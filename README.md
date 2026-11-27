@@ -1,22 +1,24 @@
 
 <!-- ================= HERO ================= -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:172554,50:2563EB,100:60A5FA&height=220&section=header&text=Jieun%20Han&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Data%20%7C%20Technology%20%7C%20Business&descSize=18&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=142B52&height=230&section=header&text=JIEUN%20HAN&fontSize=75&fontColor=FFFFFF&fontAlignY=42&animation=fadeIn&desc=DATA%20%7C%20TECHNOLOGY%20%7C%20BUSINESS&descSize=19&descColor=93C5FD&descAlignY=70" width="100%"/>
 
 ### Turning Data into Insights, Ideas into Solutions.
 
 <br/>
 
-<a href="https://github.com/Jeeunun">
-  <img src="https://komarev.com/ghpvc/?username=Jeeunun&style=flat-square&color=2563EB&label=PROFILE+VIEWS"/>
-</a>
+<img src="https://img.shields.io/badge/DATA_ANALYSIS-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/CLOUD-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/AUTOMATION-2563EB?style=flat-square"/>
 
-<a href="https://github.com/Jeeunun?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore-My_Repositories-172554?style=flat-square&logo=github&logoColor=white"/>
-</a>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Jeeunun&style=flat-square&color=2563EB&label=PROFILE+VIEWS"/>
 
 </div>
+
 
 ---
 
@@ -127,13 +129,16 @@ Built a news platform providing integrated articles, economic indicators, keywor
 
 ### ⚙️ Engineering & Automation
 
+
+### ⚙️ Engineering & Automation
+
 <table>
 <tr>
 <td width="100%" valign="top">
 
 <h3>03. Automated Consolidation of Cash Flow Data</h3>
 
-**Excel Data Integration & Business Process Automation**
+**Python-based Data Integration & Business Process Automation**
 
 Developed a Python-based automation program to consolidate monthly cash flow data from multiple departments.
 
@@ -145,13 +150,14 @@ Developed a Python-based automation program to consolidate monthly cash flow dat
 
 <br/>
 
-<a href="https://github.com/Jeeunun/automated_consolidation-of-cash-flow-data_SHUC](https://github.com/Jeeunun/Automated-consolidation-of-cash-flow-data_SHUC.git">
+<a href="https://github.com/Jeeunun/Automated-consolidation-of-cash-flow-data_SHUC">
   <img src="https://img.shields.io/badge/VIEW_PROJECT-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
 </tr>
 </table>
+
 
 ---
 
